@@ -1,0 +1,82 @@
+﻿{
+  "src": "中国传统蓝染技艺数字文化展.html",
+  "url": "file:///C:/Users/HUAWEI/Doubao/chats/2026-12-01/new-chat/%E8%93%9D%E6%9F%93%E6%95%B0%E5%AD%97%E5%B1%95/%E4%B8%AD%E5%9B%BD%E4%BC%A0%E7%BB%9F%E8%93%9D%E6%9F%93%E6%8A%80%E8%89%BA%E6%95%B0%E5%AD%97%E6%96%87%E5%8C%96%E5%B1%95.html",
+  "outdir": "C:\\Users\\HUAWEI\\Doubao\\chats\\2026-12-01\\new-chat\\蓝染数字展\\_shots\\craft",
+  "include": [
+    "lint",
+    "screenshots",
+    "structure"
+  ],
+  "shots": {
+    "desktop": {
+      "screenshot": "C:\\Users\\HUAWEI\\Doubao\\chats\\2026-12-01\\new-chat\\蓝染数字展\\_shots\\craft\\中国传统蓝染技艺数字文化展_desktop.jpg",
+      "screenshotBytes": 126163,
+      "truncated": false,
+      "structure": {
+        "title": "青出于蓝 · 中国传统蓝染技艺数字文化展",
+        "firstH1": "青出于蓝",
+        "viewport": {
+          "w": 1406,
+          "h": 756
+        },
+        "fullpage": {
+          "w": 1406,
+          "h": 2445
+        },
+        "counts": {
+          "section": 13,
+          "h1": 1,
+          "h2": 5,
+          "img": 12,
+          "canvas": 0,
+          "svg": 0,
+          "links": 74,
+          "buttons": 6
+        }
+      },
+      "consoleErrors": [],
+      "consoleWarnings": [],
+      "horizontalOverflow": [],
+      "resourceErrors": [],
+      "clippedText": [
+        {
+          "tag": "div",
+          "text": "INDIGO\n      扎染 · 蜡染 · 蓝印花布\n    \n\n    \n      中国传统蓝染技艺数字文化展\n ",
+          "rect": [
+            0,
+            0,
+            1406,
+            756
+          ],
+          "clippedX": 29,
+          "clippedY": 16
+        }
+      ],
+      "clippedTextHint": "含义：overflow:hidden|clip 的容器把内部文本裁掉了。clippedX/Y 是被吃掉多少 px。已自动排除 text-overflow:ellipsis 单行截断和 -webkit-line-clamp 多行截断（这两个是设计意图）。 | 修法：把容器 height 改成 min-height、或允许内容溢出、或缩短文案。 | 豁免：(1) 5-20px 小值可能是行高/边距计算的边界抖动、动画过程中的瞬时状态；(2) 故意的 marquee/scroll 容器（虽然 overflow:hidden 但依赖 JS 滚动）。",
+      "misalignedBlocks": [
+        {
+          "tag": "div.hero",
+          "text": "INDIGO\n      扎染 · 蜡染 · 蓝印花布\n    \n\n    \n      中国传统蓝染技艺数字文化展\n ",
+          "rect": [
+            0,
+            0,
+            1406,
+            756
+          ],
+          "widthDeltaVsGrid": 186,
+          "gridWidth": 1220,
+          "containerWidth": 1406,
+          "containerTag": "section#home"
+        }
+      ],
+      "misalignedBlocksHint": "含义：section/main/article 直接子级里，个别元素撑到父容器全宽、其他兄弟明显更窄。widthDeltaVsGrid=比栅格宽多少 px、gridWidth=正常栅格宽度、containerWidth=父容器宽度。最常见根因：HTML 标签闭合错位（<p> 忘了 </p> 等）导致元素跳出 .wrap/.container 层级，浏览器容错解析、不报 console 错但布局层级已被打乱。 | 修法：从 containerTag 定位到出问题的 section，逐行检查该 section 内前面的 HTML 标签闭合。 | 豁免：(1) **full-bleed / breakout 布局**——故意做全宽 hero、全宽 gradient divider、文章里跳出正文栏的大图/引用块（杂志排版）。看截图确认是设计意图后忽略；(2) sticky/absolute 顶栏错放在 section 直接子级下（罕见）。",
+      "reportSource": "cdp"
+    }
+  },
+  "engine": "chrome_cli",
+  "chromiumExec": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+  "evalIgnored": "chrome_cli 降级模式不支持 --eval 注入，本次已忽略；如需注入 JS，请装 playwright。",
+  "engineDegraded": true,
+  "engineDegradedReason": "playwright 未装",
+  "elapsedSec": 4.7
+}
